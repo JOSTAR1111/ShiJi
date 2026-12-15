@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>拾记 · 随身背诵</title>
+<style>
+:root{--paper:#f7f6f0;--card:#fffef9;--ink:#243b35;--muted:#65756b;--line:#e1e6d9;--accent:#276b59;--soft:#e1eee4;--warm:#b36e42;--warn:#9b4c40;--shadow:0 4px 20px #263e3010;--r:18px}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}button,input,select,textarea{font:inherit;color:inherit}button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:11px 15px;cursor:pointer;font-weight:600;min-height:44px;line-height:1.35}button:active{transform:translateY(1px)}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #7ab69f;outline-offset:2px}.primary{background:var(--accent);border-color:var(--accent);color:white}.ghost{background:transparent;border-color:transparent;color:var(--accent)}.danger{color:var(--warn)}.small{min-height:38px;padding:8px 11px;font-size:13px}.full{width:100%}input:not([type=checkbox]):not([type=range]),textarea,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;min-width:0}textarea{resize:vertical;line-height:1.75}input[type=checkbox],input[type=range]{accent-color:var(--accent)}h1,h2,h3,p{margin:0}h1{font-size:25px;letter-spacing:.04em}h2{font-size:22px;line-height:1.35}h3{font-size:16px}small,.muted{color:var(--muted);font-size:12px}.shell{max-width:760px;margin:auto;min-height:100vh;display:flex;flex-direction:column}.mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 20px 12px}.brand{display:flex;align-items:center;gap:10px}.logo{width:43px;height:43px;border-radius:15px;background:var(--ink);color:#f7efdb;display:grid;place-items:center;font-family:serif;font-size:26px}.overline{font-size:10px;letter-spacing:.17em;font-weight:800;color:var(--muted)}.local{font-size:11px;color:var(--accent);border:1px solid #cad9ce;border-radius:99px;padding:4px 9px;white-space:nowrap}.content{padding:4px 16px 100px;flex:1}.page{display:none}.page.active{display:block}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0}.section-head p{color:var(--muted);font-size:13px;margin-top:3px}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:12px 0;box-shadow:var(--shadow)}.hero{background:#244f42;color:#f6f4e8;position:relative;overflow:hidden;padding:24px 20px;border-radius:22px;margin:10px 0 16px}.hero:after{content:'';position:absolute;right:-24px;top:-75px;width:200px;height:200px;border:1px solid #d4e7cb35;border-radius:50%;box-shadow:0 0 0 24px #d4e7cb10,0 0 0 48px #d4e7cb0b;pointer-events:none}.hero small{color:#c2dbcc}.hero .number{font-size:48px;line-height:1.25;font-weight:700;letter-spacing:-.06em;margin:8px 0}.hero .primary{background:#f6efdb;border-color:#f6efdb;color:#244f42;margin-top:18px;position:relative;z-index:1}.hero .ghost{color:#f6f4e8}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.grid2,.grid3{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.stat{padding:14px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px}.stat strong{display:block;font-size:25px;line-height:1.25;font-variant-numeric:tabular-nums;margin-bottom:3px}.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:650}.tag{font-size:11px;padding:3px 8px;border-radius:20px;background:var(--soft);color:var(--accent);white-space:nowrap}.tag.due{background:#fae8d6;color:#92582d}.tag.neutral{background:#edf0eb;color:var(--muted)}.item{border-top:1px solid var(--line);padding:14px 0}.item:first-child{border-top:0;padding-top:0}.item:last-child{padding-bottom:0}.item-title{font-weight:650;font-size:16px;overflow-wrap:anywhere}.item p{font-size:13px;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0}.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.grow{flex:1;min-width:0}.progress{height:7px;border-radius:10px;background:#e3e8dd;overflow:hidden}.progress div{height:100%;border-radius:10px;background:var(--accent)}.nav{position:fixed;bottom:0;left:0;right:0;background:#fffef9f5;border-top:1px solid var(--line);padding:7px max(10px,env(safe-area-inset-right)) calc(7px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));backdrop-filter:blur(10px);z-index:10}.nav-inner{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.nav button{background:transparent;border:0;padding:6px 3px 5px;min-height:54px;color:var(--muted);font-size:11px}.nav button svg{display:block;width:22px;height:22px;margin:0 auto 4px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.nav button.active{color:var(--accent);background:var(--soft)}.notice{padding:11px 13px;border-radius:12px;background:#edf3e9;color:#47634e;font-size:13px;margin:10px 0;overflow-wrap:anywhere}.notice.warn{background:#fff0dc;color:#8b592b}.notice.error{background:#ffebe4;color:var(--warn)}.empty{padding:22px 6px;text-align:center;color:var(--muted);font-size:14px}.seg{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0}.seg button{padding:8px 11px;font-size:13px;min-height:40px;flex:1}.seg button.active{background:var(--soft);color:var(--accent);border-color:#a8c7b4}.study-text{font-size:19px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere;min-height:120px;padding:16px 0}.study-text .mask{color:#9aafa3}.study-text .correct{color:var(--accent)}.study-text .wrong{color:var(--warn);background:#fce6dd}.rating{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.rating button{text-align:left;min-height:62px}.rating button small{display:block;font-weight:400;margin-top:4px}.rating button:nth-child(1){color:var(--warn)}.rating button:nth-child(2){color:var(--warm)}.rating button:nth-child(3),.rating button:nth-child(4){color:var(--accent)}.chip{padding:4px 7px;background:#edf0e8;border-radius:6px;display:inline-block;font-size:12px;margin:3px}.modal-mask{position:fixed;inset:0;background:#223e3566;z-index:30;display:grid;place-items:center;padding:16px}.modal{width:100%;max-width:620px;background:var(--card);border-radius:20px;max-height:88vh;overflow:auto;padding:20px;box-shadow:0 10px 50px #243b3530}.toast{position:fixed;bottom:calc(86px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:13px 18px;max-width:92vw;width:max-content;background:#203f35;color:#fff;z-index:40;border-radius:12px;font-size:13px;box-shadow:var(--shadow)}[hidden]{display:none!important}.divider{height:1px;background:var(--line);margin:15px 0}.hint{font-size:13px;color:var(--muted);margin:7px 0}.review-panel{padding-bottom:18px}.kbd{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f4ec;border-radius:10px;padding:12px;font-size:13px}.footer{font-size:11px;color:var(--muted);text-align:center;padding:8px 0 14px}.search{margin:12px 0}.limit{font-size:12px;color:var(--muted)}@media(min-width:550px){.content{padding-left:24px;padding-right:24px}.mast{padding-left:28px;padding-right:28px}.rating{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="mast"><div class="brand"><div class="logo">记</div><div><div class="overline">RECALL · PERSONAL</div><h1>拾记</h1></div></div><div id="localBadge" class="local">离线个人版</div></header>
+<main class="content">
+<section id="page-today" class="page active">
+<div class="section-head"><div><small id="todayDate"></small><h2>今天，记住一点。</h2></div><button class="small ghost" data-go="add">＋ 新材料</button></div>
+<div class="hero"><small>等待你复习的段落</small><div class="number" id="dueCount">0</div><p id="dueCaption">今天还没有背诵任务</p><button id="startDue" class="primary full">开始今日复习</button></div>
+<div class="grid3"><div class="stat"><strong id="materialCount">0</strong><small>材料</small></div><div class="stat"><strong id="reviewCount">0</strong><small>今日练习</small></div><div class="stat"><strong id="masteredCount">0</strong><small>长期巩固</small></div></div>
+<div class="section-head"><h3>下一次复习</h3><button class="small ghost" data-go="plan">查看计划 ›</button></div><div id="upcoming" class="card"></div>
+<div class="section-head"><h3>最近七天</h3><small>实际提交的复习次数</small></div><div id="week" class="card"></div>
+<div id="homeNotice" class="notice"></div>
+</section>
+<section id="page-library" class="page">
+<div class="section-head"><div><h2>背诵材料</h2><p>你的文章、政策、讲话稿和知识点。</p></div><button class="primary small" data-go="add">＋ 添加</button></div>
+<input id="search" class="search" placeholder="搜索标题、标签或正文" aria-label="搜索材料">
+<div id="libraryList"></div>
+</section>
+<section id="page-add" class="page">
+<div class="section-head"><div><h2>添加背诵材料</h2><p>保留原文，不自动改写或概括。</p></div><button class="small ghost" data-go="library">返回</button></div>
+<div class="card">
+<div class="field"><label for="title">材料标题</label><input id="title" maxlength="150" placeholder="例如：某项制度、讲话稿"></div>
+<div class="field"><label for="tag">分类 / 标签（可选）</label><input id="tag" maxlength="80" placeholder="理论学习、工作知识……"></div>
+<div class="field"><label for="content">需要背诵的原文</label><textarea id="content" rows="9" placeholder="将文章或段落粘贴在这里"></textarea><small id="charCount">0 字符</small></div>
+<div class="row"><button id="importText" class="small">导入 TXT / MD</button><button id="sample" class="small">填入示例</button><input id="textFile" type="file" accept=".txt,.md,text/plain,text/markdown" hidden></div>
+<div class="field"><label for="split">拆分方式</label><select id="split"><option value="paragraph">按段落（推荐）</option><option value="sentence">按句子</option><option value="whole">整篇为一项</option></select><small>过长段落会拆成不超过约 350 字的片段；整篇模式不拆分。原文保留在材料中。</small></div>
+<div id="splitPreview" class="notice">请先输入正文。</div>
+<button id="saveMaterial" class="primary full">保存并加入复习计划</button>
+</div>
+</section>
+<section id="page-study" class="page">
+<div class="section-head"><div><small id="studySource"></small><h2 id="studyTitle">背诵练习</h2></div><button id="quitStudy" class="small ghost">退出</button></div>
+<div class="card review-panel">
+<div class="row between"><small id="studyProgress"></small><span id="studyStatus" class="tag"></span></div><div class="progress" style="margin-top:10px"><div id="studyBar"></div></div>
+<div class="seg" id="studyModes"><button data-mode="read">原文</button><button data-mode="first">首字</button><button data-mode="cloze">挖空</button><button data-mode="recall">默背</button><button data-mode="write">默写</button></div>
+<div id="clozeOptions" hidden><div class="row between"><label for="clozeRange">隐藏比例 <strong id="clozePct">60%</strong></label><button id="reshuffle" class="small ghost">重新挖空</button></div><input type="range" id="clozeRange" min="20" max="100" step="10" value="60" style="width:100%"></div>
+<div id="studyText" class="study-text"></div>
+<div id="writePanel" hidden><textarea id="answer" rows="6" placeholder="在不看原文的情况下默写；也可使用输入法语音转文字"></textarea><div class="row" style="margin-top:10px"><button id="compare" class="primary">核对默写</button><label class="hint"><input id="ignorePunct" type="checkbox" checked> 忽略标点与空格</label></div><div id="comparison"></div></div>
+<div class="row"><button id="reveal" class="primary grow">查看原文</button><button id="skip" class="small">跳过</button></div>
+<div class="divider"></div>
+<div id="ratingArea" hidden><h3>刚才背得怎么样？</h3><p class="hint" id="ratingHint">只按实际掌握程度评分，系统据此安排下次复习。</p><div id="ratingButtons" class="rating"></div></div>
+</div>
+<div id="studyHelp" class="notice">先尝试回忆，再查看原文，最后选择记忆程度。</div>
+</section>
+<section id="page-detail" class="page">
+<div class="section-head"><div><small id="detailTag"></small><h2 id="detailTitle"></h2></div><button class="small ghost" data-go="library">返回</button></div>
+<div id="detailBody"></div>
+</section>
+<section id="page-plan" class="page">
+<div class="section-head"><div><h2>复习计划</h2><p>到期时间随每次实际复习动态更新。</p></div></div>
+<div class="card"><div class="seg" id="planModes"><button data-plan="all" class="active">全部</button><button data-plan="due">已到期</button><button data-plan="future">未到期</button></div><div id="planList"></div></div>
+<button id="icsExport" class="full">导出未来复习到手机日历（.ics）</button><p class="hint">日历文件是当前计划的快照，复习后需要重新导入或更新旧日程；不能自动同步。</p>
+</section>
+<section id="page-settings" class="page">
+<div class="section-head"><div><h2>设置与备份</h2><p>个人数据只在设备上处理。</p></div></div>
+<div class="card"><h3>记忆间隔</h3><p class="hint">参考艾宾浩斯思想的自定义间隔重复策略，不是 FSRS 或精确的个人遗忘曲线。忘记时回到短间隔，困难时退一步，记得时逐步推进，简单时跳过一级。</p>
+<div class="field"><label for="intervals">各阶段间隔（以分钟为单位，逗号分隔）</label><textarea id="intervals" rows="2"></textarea><small>默认：5 分钟、30 分钟、12 小时、1 天、2 天、4 天、7 天、15 天、30 天；必须递增。最后一档循环巩固。</small></div><div id="intervalChips"></div><div class="row" style="margin-top:12px"><button id="saveIntervals" class="primary">保存间隔</button><button id="resetIntervals">恢复默认</button></div><p class="hint">改变间隔不会提前修改已经安排的到期时间，仅影响之后的评分调度。</p></div>
+<div class="card"><h3>复习提醒</h3><div id="reminderStatus" class="notice"></div><div class="field"><label><input id="dailyEnabled" type="checkbox"> 每日固定提醒</label><label for="dailyTime">每日提醒时间</label><input id="dailyTime" type="time" value="20:00"><label><input id="dueEnabled" type="checkbox"> 下一批内容到期提醒</label></div><button id="saveReminder" class="primary full">保存提醒设置</button><button id="testReminder" class="full" style="margin-top:8px">测试通知</button><p class="hint">原生安卓版通过系统通知提醒，实际到达时间可能受省电策略影响。网页离线版关闭页面后不能持续提醒，请导出日历或交给 WorkBuddy。</p></div>
+<div class="card"><h3>WorkBuddy 协作</h3><p class="hint">导出当前计划与待复习材料，交给 WorkBuddy 设置定时任务。此版本不直接连接 MCP；不会擅自将内容上传。</p><button id="workExport" class="full">导出 WorkBuddy 复习任务 JSON</button><button id="workPrompt" class="full" style="margin-top:8px">查看 / 复制 WorkBuddy 提示词</button></div>
+<div class="card"><h3>数据管理</h3><p class="hint" id="storageStatus"></p><div class="grid2"><button id="backup">导出完整备份</button><button id="restore">导入 JSON 备份</button></div><input id="backupFile" type="file" accept=".json,application/json" hidden><button id="clearAll" class="danger full" style="margin-top:10px">清空全部学习数据</button></div>
+<div class="card"><h3>关于拾记</h3><p class="hint">V1.0 · 本地个人背诵工具。适合理论材料、讲话稿、规章制度、考试知识。默写比较采用文本差异算法，仅提供辅助核对；语音转文字由手机输入法提供，不内置在线 AI。</p></div>
+</section>
+<div class="footer">拾记 · 每一次回忆，都让记忆更牢固。</div>
+</main>
+<nav class="nav"><div class="nav-inner">
+<button data-go="today" class="active"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></svg>今日</button>
+<button data-go="library"><svg viewBox="0 0 24 24"><path d="M4 4h6c2 0 2 2 2 2v15c0-2-2-2-4-2H4zM20 4h-6c-2 0-2 2-2 2v15c0-2 2-2 4-2h4z"/></svg>材料</button>
+<button data-go="plan"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h3m4 0h3m-10 4h3"/></svg>计划</button>
+<button data-go="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M10 3h4l1 3 3 1 3 4-2 2v3l-3 3-3-1-3 2-4-2v-3l-3-2 1-4 3-1z"/></svg>设置</button>
+</div></nav>
+</div>
+<div id="modalMask" class="modal-mask" hidden><div class="modal"><div class="row between"><h3 id="modalTitle"></h3><button id="modalClose" class="ghost small">关闭</button></div><div id="modalBody"></div></div></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script>
+
+"use strict";
+const $=id=>document.getElementById(id),$$=q=>Array.from(document.querySelectorAll(q));
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DEFAULT=[5,30,720,1440,2880,5760,10080,21600,43200],KEY='shiji.personal.v1',NATIVE=typeof window.Shiji!=='undefined';
+const uid=()=>Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12), now=()=>Date.now();
+const initial=()=>({version:1,materials:[],history:[],settings:{intervals:[...DEFAULT],dailyEnabled:true,dailyTime:'20:00',dueEnabled:true}});
+let state=initial(),storageError='',page='today',session=null,detailId='',planFilter='all',toastTimer,studyMode='cloze',reveal=false,seed=1,editingId=null;
+const minutes=n=>n>=1440&&n%1440===0?(n/1440)+'天':n>=60&&n%60===0?(n/60)+'小时':n+'分钟';
+const datefmt=t=>new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(t));
+const datekey=t=>{let d=new Date(t);return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-')};
+const validIntervals=a=>Array.isArray(a)&&a.length>=2&&a.length<=20&&a.every((n,i)=>Number.isInteger(n)&&n>=1&&n<=525600&&(i===0||n>a[i-1]));
+function normalize(raw){
+ if(!raw||raw.version!==1||!Array.isArray(raw.materials)||!Array.isArray(raw.history))throw Error('不支持的备份结构');
+ const s=initial(),ids=new Set();
+ s.materials=raw.materials.map(m=>{
+ if(!m||typeof m.title!=='string'||typeof m.content!=='string'||!Array.isArray(m.parts)||!m.parts.length)throw Error('材料格式不完整');
+ let id=String(m.id);if(!id||ids.has(id))throw Error('重复材料编号');ids.add(id);
+ return {id,title:m.title,tag:String(m.tag||''),content:m.content,created:Number(m.created)||now(),split:['paragraph','sentence','whole'].includes(m.split)?m.split:'paragraph',parts:m.parts.map(p=>{
+ let pid=String(p.id);if(!pid||ids.has(pid)||typeof p.text!=='string'||!p.text.trim()||!Number.isFinite(p.due))throw Error('复习段落格式错误');ids.add(pid);
+ return {id:pid,text:p.text,due:Math.max(0,p.due),stage:Number.isInteger(p.stage)?Math.max(-1,Math.min(19,p.stage)):-1,reviews:Math.max(0,Number(p.reviews)||0),last:Number(p.last)||0,lastRating:String(p.lastRating||'')};
+ })};
+ });
+ s.history=raw.history.filter(h=>h&&Number.isFinite(h.time)&&typeof h.partId==='string'&&['again','hard','good','easy'].includes(h.rating)).map(h=>({time:h.time,partId:h.partId,materialId:String(h.materialId),rating:h.rating,early:!!h.early}));
+ let v=raw.settings||{};s.settings.intervals=validIntervals(v.intervals)?v.intervals:[...DEFAULT];s.settings.dailyEnabled=v.dailyEnabled!==false;s.settings.dueEnabled=v.dueEnabled!==false;s.settings.dailyTime=/^([01]\d|2[0-3]):[0-5]\d$/.test(v.dailyTime)?v.dailyTime:'20:00';return s;
+}
+try{let raw=NATIVE?Shiji.load():localStorage.getItem(KEY);if(raw)state=normalize(JSON.parse(raw));}catch(e){storageError='无法读取上次保存的数据：'+e.message;}
+function allParts(){return state.materials.flatMap(m=>m.parts.map(p=>({m,p})))}
+function dueParts(){return allParts().filter(x=>x.p.due<=now()).sort((a,b)=>a.p.due-b.p.due)}
+function save(){
+ try{let raw=JSON.stringify(state);if(NATIVE){if(Shiji.save(raw)!=='ok')throw Error('安卓存储写入失败');}else localStorage.setItem(KEY,raw);storageError='';return true;}
+ catch(e){storageError='自动保存失败，请立即导出 JSON 备份。'+e.message;toast(storageError,true);return false;}
+}
+function toast(s,bad=false){$('toast').textContent=s;$('toast').style.background=bad?'#9b4c40':'#203f35';$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,4000)}
+function go(p){if(page==='study'&&p!=='study'&&session&&!session.ended){if(!confirm('退出本轮练习？已经评分的记录会保留。'))return;session=null;}page=p;$$('.page').forEach(el=>el.classList.toggle('active',el.id==='page-'+p));$$('.nav button').forEach(el=>el.classList.toggle('active',el.dataset.go===p||(p==='detail'&&el.dataset.go==='library')||(p==='add'&&el.dataset.go==='library')));render();window.scrollTo({top:0,behavior:'instant'});}
+function render(){if(page==='today')renderToday();if(page==='library')renderLibrary();if(page==='detail')renderDetail();if(page==='plan')renderPlan();if(page==='settings')renderSettings();if(page==='add')renderSplit();}
+$$('[data-go]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.go==='add')prepareAdd();go(b.dataset.go)}));
+function itemMarkup(x){return `<div class="item"><div class="row between"><div class="item-title">${E(x.m.title)}</div><span class="tag ${x.p.due<=now()?'due':'neutral'}">${x.p.due<=now()?'已到期':E(datefmt(x.p.due))}</span></div><p class="clamp">${E(x.p.text)}</p><div class="row between"><small>第 ${x.m.parts.indexOf(x.p)+1} 段 · 已练习 ${x.p.reviews} 次</small><button class="small" data-practice="${E(x.p.id)}">练习</button></div></div>`}
+function bindPractice(root){root.querySelectorAll('[data-practice]').forEach(b=>b.onclick=()=>{let x=allParts().find(x=>x.p.id===b.dataset.practice);if(x)start([x],'单段练习')})}
+function renderToday(){let d=dueParts(),a=allParts(),future=a.filter(x=>x.p.due>now()).sort((a,b)=>a.p.due-b.p.due);
+ $('todayDate').textContent=new Intl.DateTimeFormat('zh-CN',{month:'long',day:'numeric',weekday:'long'}).format(new Date());
+ $('dueCount').textContent=d.length;$('dueCaption').textContent=d.length?`来自 ${new Set(d.map(x=>x.m.id)).size} 份材料 · 先完成到期复习`:(a.length?'到期任务已完成，可以提前练习。':'先添加一份需要背诵的材料。');
+ $('startDue').disabled=!d.length;$('materialCount').textContent=state.materials.length;$('reviewCount').textContent=state.history.filter(h=>datekey(h.time)===datekey(now())).length;$('masteredCount').textContent=a.filter(x=>x.p.stage>=state.settings.intervals.length-1).length;
+ $('upcoming').innerHTML=future.length?future.slice(0,3).map(itemMarkup).join(''):'<div class="empty">暂无未来任务</div>';bindPractice($('upcoming'));
+ let days=[];for(let i=6;i>=0;i--){let dt=new Date();dt.setDate(dt.getDate()-i);let n=state.history.filter(h=>datekey(h.time)===datekey(+dt)).length;days.push({d:dt.getMonth()+1+'/'+dt.getDate(),n})}
+ let max=Math.max(1,...days.map(x=>x.n));$('week').innerHTML=days.map(x=>`<div class="row" style="margin:8px 0"><small style="width:42px">${x.d}</small><div class="progress grow"><div style="width:${x.n/max*100}%"></div></div><small style="width:30px;text-align:right">${x.n}</small></div>`).join('');
+ $('homeNotice').textContent=storageError||(NATIVE?'背诵记录保存在手机本机。建议定期备份。':'网页离线版：关闭页面后不能发出后台提醒，可导出日历或交由 WorkBuddy。建议定期导出备份。');$('homeNotice').className='notice'+(storageError?' error':'');
+}
+$('startDue').onclick=()=>start(dueParts(),'今日复习');
+function renderLibrary(){let q=$('search').value.trim().toLowerCase();let ms=state.materials.filter(m=>[m.title,m.tag,m.content].some(v=>v.toLowerCase().includes(q)));
+ $('libraryList').innerHTML=ms.length?ms.map(m=>{let d=m.parts.filter(p=>p.due<=now()).length,learned=m.parts.filter(p=>p.reviews>0).length;return `<div class="card"><div class="row between"><h3 class="grow">${E(m.title)}</h3><span class="tag ${d?'due':'neutral'}">${d?d+' 段待复习':'暂无到期'}</span></div><small>${E(m.tag||'未分类')} · ${m.parts.length} 段 · 已练习 ${learned} 段</small><p class="hint clamp">${E(m.content)}</p><div class="progress" style="margin:12px 0"><div style="width:${learned/m.parts.length*100}%"></div></div><div class="row"><button class="primary grow" data-study-material="${E(m.id)}">背诵</button><button data-detail="${E(m.id)}">详情</button></div></div>`}).join(''):'<div class="card empty">没有匹配的材料。点击「＋ 添加」开始。</div>';
+ $$('[data-study-material]').forEach(b=>b.onclick=()=>{let m=state.materials.find(m=>m.id===b.dataset.studyMaterial);if(m)start(m.parts.map(p=>({m,p})),'全文分段练习')});
+ $$('[data-detail]').forEach(b=>b.onclick=()=>{detailId=b.dataset.detail;go('detail')});
+}
+$('search').oninput=renderLibrary;
+function splitText(s,method){if(!s.trim())return [];if(method==='whole')return [s];let blocks=method==='sentence'?(s.match(/[^。！？!?；;\n]+[。！？!?；;]*|[。！？!?；;]+/g)||[]):s.split(/\r?\n+/);let parts=[];for(let b of blocks){if(!b.trim())continue;let cs=Array.from(b);while(cs.length>350){let k=350;for(let j=349;j>=200;j--){if(/[。！？；，、,.!?;：:\s]/.test(cs[j])){k=j+1;break;}}parts.push(cs.slice(0,k).join(''));cs=cs.slice(k);}if(cs.join('').trim())parts.push(cs.join(''));}return parts}
+function prepareAdd(){editingId=null;$('title').value='';$('tag').value='';$('content').value='';$('split').value='paragraph';$('saveMaterial').textContent='保存并加入复习计划'}
+function renderSplit(){let text=$('content').value,parts=splitText(text,$('split').value);$('charCount').textContent=Array.from(text).length+' 字符';$('splitPreview').textContent=parts.length?`将生成 ${parts.length} 个背诵单元。${editingId?'原文或拆分方式改变时，本材料复习进度将重置。':''}`:'请先输入正文。';$('saveMaterial').disabled=!text.trim()}
+$('content').oninput=renderSplit;$('split').onchange=renderSplit;
+$('sample').onclick=()=>{$('title').value='示例：学习与记忆';$('tag').value='试用';$('content').value='学习的关键不只是反复阅读，更在于主动回忆。\n当我们尝试从记忆中提取信息，并及时核对原文，就能发现掌握不足的地方。\n把学习分散到不同时间，逐步增加复习间隔，有助于长期记忆。';renderSplit()};
+$('importText').onclick=()=>{if(NATIVE){Shiji.pickFile('text');}else $('textFile').click()};
+function textImported(text,name){$('content').value=text;if(!$('title').value)$('title').value=(name||'导入材料').replace(/\.(txt|md)$/i,'');renderSplit();toast('原文已导入')};
+$('textFile').onchange=async e=>{let f=e.target.files[0];if(f){try{textImported(await f.text(),f.name)}catch(e){toast(e.message,true)}}e.target.value=''};
+$('saveMaterial').onclick=()=>{let text=$('content').value,title=$('title').value.trim(),tag=$('tag').value.trim(),method=$('split').value;if(!text.trim())return toast('请先输入原文',true);if(text.length>250000)return toast('单份材料最多约25万个字符，请拆分导入',true);let parts=splitText(text,method);if(!parts.length||parts.length>5000)return toast('拆分结果过多，请分成多份材料',true);if(!title)title=text.trim().split(/\n/)[0].slice(0,35);let m=state.materials.find(m=>m.id===editingId);
+ if(m&&m.content===text&&m.split===method){m.title=title;m.tag=tag;}else{if(m&&!confirm('修改原文或拆分方式将重置这份材料的复习计划，继续吗？'))return;let mm={id:m?m.id:uid(),title,tag,content:text,split:method,created:m?m.created:now(),parts:parts.map(text=>({id:uid(),text,due:now(),stage:-1,reviews:0,last:0,lastRating:''}))};if(m){state.materials[state.materials.indexOf(m)]=mm;}else state.materials.unshift(mm);}
+ save();prepareAdd();go('library');toast('材料已保存，已加入复习计划');
+};
+function renderDetail(){let m=state.materials.find(m=>m.id===detailId);if(!m){go('library');return} $('detailTitle').textContent=m.title;$('detailTag').textContent=m.tag||'未分类';
+ $('detailBody').innerHTML=`<div class="card"><div class="row between"><small>${m.parts.length} 个背诵单元</small><button id="editMaterial" class="small">编辑材料</button></div><div class="study-text" style="font-size:16px;min-height:0">${E(m.content)}</div><button class="primary full" id="studyAll">按顺序背诵全部</button></div><div class="card"><h3>分段计划</h3><div id="detailParts" style="margin-top:15px">${m.parts.map(p=>itemMarkup({m,p})).join('')}</div></div><button class="danger full" id="deleteMaterial">删除这份材料</button>`;
+ bindPractice($('detailParts'));$('editMaterial').onclick=()=>{editingId=m.id;$('title').value=m.title;$('tag').value=m.tag;$('content').value=m.content;$('split').value=m.split||'paragraph';$('saveMaterial').textContent='保存修改';go('add')};$('studyAll').onclick=()=>start(m.parts.map(p=>({m,p})),'全文分段练习');$('deleteMaterial').onclick=()=>{if(confirm('删除此材料及其复习计划？历史练习统计仍保留。')){state.materials=state.materials.filter(x=>x.id!==m.id);save();go('library')}};
+}
+function start(items,title){if(!items.length)return toast('没有可练习的内容');session={items:[...items],index:0,title,rated:0,skipped:0,ended:false};studyMode='cloze';page='study';go('study');nextStudy(true)}
+function current(){return session?.items[session.index]}
+function nextStudy(first=false){if(!first)session.index++;reveal=false;seed=Math.floor(Math.random()*1e9);$('answer').value='';$('comparison').innerHTML='';if(!current()){finish();return}drawStudy()}
+function finish(){session.ended=true;$('studyTitle').textContent='本轮完成';$('studySource').textContent=session.title;$('studyProgress').textContent=`已评分 ${session.rated} 段 · 跳过 ${session.skipped} 段`;$('studyBar').style.width='100%';$('studyStatus').textContent='完成';$('studyText').textContent='本轮练习已记录。到期任务和下次复习时间已经更新。';$('studyModes').hidden=true;$('clozeOptions').hidden=true;$('writePanel').hidden=true;$('ratingArea').hidden=true;$('reveal').textContent='返回今日';$('reveal').onclick=()=>{session=null;go('today')};$('skip').hidden=true;$('studyHelp').textContent='下一次复习仍会根据实际评分安排。';}
+function intervalFor(p,r){let a=state.settings.intervals,old=Math.min(a.length-1,p.stage);let stage=r==='again'?0:r==='hard'?Math.max(0,old-1):r==='good'?Math.min(a.length-1,old+1):Math.min(a.length-1,old+2);return {stage,mins:a[stage]}}
+const ratings=[['again','忘记了'],['hard','有点困难'],['good','记得'],['easy','很熟练']];
+function hash(i){let n=(Math.imul(i+1,0x9e3779b1)^seed)>>>0;n=Math.imul(n^(n>>>16),0x85ebca6b)>>>0;return (n^(n>>>13))>>>0}
+function masked(text,mode){let visible=mode==='first',keep=100-Number($('clozeRange').value);return Array.from(text).map((c,i)=>{let word=/[\p{L}\p{N}]/u.test(c);if(!word){if(/[。！？!?；;\n]/.test(c))visible=true;return E(c)}let show=mode==='first'?visible:(hash(i)%100)<keep;visible=false;return show?E(c):'<span class="mask">＿</span>'}).join('')}
+function drawStudy(){let x=current();if(!x)return;let {m,p}=x;let isEarly=p.due>now();
+ $('studyTitle').textContent=session.title;$('studySource').textContent=`${m.title} · 第 ${m.parts.indexOf(p)+1} 段 / ${m.parts.length}`;$('studyProgress').textContent=`${session.index+1} / ${session.items.length}`;$('studyStatus').textContent=isEarly?'提前练习':'已到期';$('studyStatus').className='tag'+(isEarly?' neutral':' due');$('studyBar').style.width=(session.index/session.items.length*100)+'%';
+ $('studyModes').hidden=false;$$('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===studyMode));$('clozeOptions').hidden=studyMode!=='cloze'||reveal;
+ $('writePanel').hidden=studyMode!=='write';$('ratingArea').hidden=!reveal;$('skip').hidden=false;$('reveal').textContent=reveal?'隐藏原文':'查看原文';$('reveal').onclick=()=>{reveal=!reveal;drawStudy()};
+ $('studyText').innerHTML=(reveal||studyMode==='read')?E(p.text):studyMode==='first'?masked(p.text,'first'):studyMode==='cloze'?masked(p.text,'cloze'):'<span class="muted">先尝试完整回忆原文，然后核对答案。</span>';
+ $('ratingHint').textContent=isEarly?'提前练习默认只记录表现，不改变原定到期时间。':'按刚才实际掌握的程度评分，系统计算下一次复习时间。';
+ $('ratingButtons').innerHTML=ratings.map(([r,n])=>`<button data-rate="${r}">${n}<small>${isEarly?'保持原定计划':minutes(intervalFor(p,r).mins)+'后复习'}</small></button>`).join('');
+ $$('[data-rate]').forEach(b=>b.onclick=()=>rate(b.dataset.rate));
+ $('studyHelp').textContent=studyMode==='read'?'阅读熟悉后，建议切换到挖空、默背或默写模式主动回忆。':'请先尝试回忆，再查看原文，根据真实记忆表现评分。';
+}
+$$('[data-mode]').forEach(b=>b.onclick=()=>{studyMode=b.dataset.mode;reveal=false;drawStudy()});
+$('clozeRange').oninput=()=>{$('clozePct').textContent=$('clozeRange').value+'%';drawStudy()};$('reshuffle').onclick=()=>{seed=Math.floor(Math.random()*1e9);drawStudy()};
+$('quitStudy').onclick=()=>go('today');$('skip').onclick=()=>{if(session){session.skipped++;nextStudy()}};
+function rate(r){let x=current();if(!x||!reveal)return;let p=x.p,t=now(),early=p.due>t;if(!early){let z=intervalFor(p,r);p.stage=z.stage;p.due=t+z.mins*60000;}p.reviews++;p.last=t;p.lastRating=r;state.history.push({time:t,materialId:x.m.id,partId:p.id,rating:r,early});session.rated++;save();nextStudy()}
+function cleanCompare(s,ignore){let c=Array.from(s.normalize('NFC'));return ignore?c.filter(x=>!/[\p{P}\p{Z}\s]/u.test(x)):c}
+function diff(a,b){let n=a.length,m=b.length;if(n*m>2000000||n>65535||m>65535)return null;let w=m+1,dp=new Uint16Array((n+1)*w);for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)dp[i*w+j]=a[i]===b[j]?1+dp[(i+1)*w+j+1]:Math.max(dp[(i+1)*w+j],dp[i*w+j+1]);let i=0,j=0,missing=[],extra=[],original=[];while(i<n||j<m){if(i<n&&j<m&&a[i]===b[j]){original.push(E(a[i]));i++;j++}else if(i<n&&(j>=m||dp[(i+1)*w+j]>=dp[i*w+j+1])){missing.push(a[i]);original.push('<span class="wrong">'+E(a[i])+'</span>');i++}else{extra.push(b[j]);j++}}return {match:dp[0],missing,extra,original:original.join('')}}
+$('compare').onclick=()=>{let x=current();if(!x)return;let a=cleanCompare(x.p.text,$('ignorePunct').checked),b=cleanCompare($('answer').value,$('ignorePunct').checked);if(!b.length)return toast('请先输入默写内容',true);let d=diff(a,b);reveal=true;drawStudy();if(!d){$('comparison').innerHTML=`<div class="notice warn">${a.join('')===b.join('')?'文本完全一致。':'原文过长，已显示原文供人工逐段核对。请使用分段背诵获得详细差异。'}</div>`;return}let score=a.length+b.length?Math.round(200*d.match/(a.length+b.length)):100;$('comparison').innerHTML=`<div class="notice">文字匹配度：${score}%（辅助指标，不等于记忆掌握率）<br>原文未匹配 ${d.missing.length} 字符 · 默写多出 ${d.extra.length} 字符</div><div class="kbd">${d.original}</div>${d.extra.length?'<p class="hint">额外/不匹配的默写文字：'+E(d.extra.join(''))+'</p>':''}<p class="hint">红色为原文中未匹配的字符；已按选项处理标点。</p>`;};
+function renderPlan(){let a=allParts().sort((a,b)=>a.p.due-b.p.due);if(planFilter==='due')a=a.filter(x=>x.p.due<=now());if(planFilter==='future')a=a.filter(x=>x.p.due>now());$('planList').innerHTML=a.length?`<p class="hint">${a.length} 个复习单元${a.length>200?'（显示前 200 个）':''}</p>`+a.slice(0,200).map(itemMarkup).join(''):'<div class="empty">没有符合条件的复习任务。</div>';bindPractice($('planList'))}
+$$('[data-plan]').forEach(b=>b.onclick=()=>{planFilter=b.dataset.plan;$$('[data-plan]').forEach(x=>x.classList.toggle('active',x===b));renderPlan()});
+function renderSettings(){$('intervals').value=state.settings.intervals.join(', ');$('intervalChips').innerHTML=state.settings.intervals.map(n=>'<span class="chip">'+minutes(n)+'</span>').join('');$('dailyEnabled').checked=state.settings.dailyEnabled;$('dailyTime').value=state.settings.dailyTime;$('dueEnabled').checked=state.settings.dueEnabled;$('reminderStatus').textContent=NATIVE?'安卓通知：请允许通知权限；到期提醒和每日提醒会使用系统闹钟。':'当前为浏览器离线版，无法在关闭页面后持续运行。可导出日历文件或通过 WorkBuddy 提醒。';$('reminderStatus').className='notice'+(NATIVE?'':' warn');$('testReminder').disabled=!NATIVE;$('storageStatus').textContent=storageError||(NATIVE?'安卓应用私有存储，卸载会丢失数据，请定期备份。':'使用浏览器本地存储；不同浏览器、文件位置及隐私设置可能导致数据隔离，建议每次重要学习后备份。');}
+$('saveIntervals').onclick=()=>{let a=$('intervals').value.split(/[,，\s]+/).filter(Boolean).map(Number);if(!validIntervals(a))return toast('请输入2—20个递增的正整数分钟数，最大365天',true);state.settings.intervals=a;save();renderSettings();toast('复习间隔已保存')};
+$('resetIntervals').onclick=()=>{state.settings.intervals=[...DEFAULT];save();renderSettings();toast('已恢复默认间隔')};
+$('saveReminder').onclick=()=>{let t=$('dailyTime').value;if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(t))return toast('请选择有效时间',true);state.settings.dailyTime=t;state.settings.dailyEnabled=$('dailyEnabled').checked;state.settings.dueEnabled=$('dueEnabled').checked;save();if(NATIVE&&(state.settings.dailyEnabled||state.settings.dueEnabled))Shiji.requestNotifications();toast(NATIVE?'已保存，请确认通知权限。':'已保存。网页关闭后的提醒需使用日历或 WorkBuddy。')};
+$('testReminder').onclick=()=>{if(NATIVE)Shiji.testNotification()};
+function fileOut(name,text,mime){if(NATIVE){Shiji.exportFile(name,text,mime);return}let u=URL.createObjectURL(new Blob([text],{type:mime+';charset=utf-8'})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),10000)}
+function backupIn(text){try{let s=normalize(JSON.parse(text));if(!confirm(`导入备份将覆盖现有资料。备份包含 ${s.materials.length} 份材料，继续吗？`))return;state=s;if(NATIVE)Shiji.resetNotificationWatermark();save();go('today');toast('备份已恢复')}catch(e){toast('导入失败：'+e.message,true)}}
+window.onNativeFile=function(kind,text,name){if(kind==='text')textImported(text,name);else if(kind==='backup')backupIn(text)};
+$('backup').onclick=()=>fileOut('拾记-完整备份-'+datekey(now())+'.json',JSON.stringify(state,null,2),'application/json');
+$('restore').onclick=()=>NATIVE?Shiji.pickFile('backup'):$('backupFile').click();
+$('backupFile').onchange=async e=>{let f=e.target.files[0];if(f){try{backupIn(await f.text())}catch(e){toast(e.message,true)}}e.target.value=''};
+$('clearAll').onclick=()=>{if(confirm('永久清空全部材料和复习历史？请先备份。')){state=initial();if(NATIVE)Shiji.resetNotificationWatermark();save();go('today');toast('已清空')}};
+function icsEscape(s){return String(s).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;')}
+const utc=t=>new Date(t).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z$/,'Z');
+$('icsExport').onclick=()=>{let a=allParts().filter(x=>x.p.due>now());if(!a.length)return toast('暂时没有未来到期的复习任务');let groups=new Map();for(let x of a){let k=Math.floor(x.p.due/60000)*60000;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)}let lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Shiji//Personal Review//ZH','CALSCALE:GREGORIAN'];for(let [t,xs] of groups){lines.push('BEGIN:VEVENT','UID:shiji-'+t+'-'+xs[0].p.id+'@local','DTSTAMP:'+utc(now()),'DTSTART:'+utc(t),'DTEND:'+utc(t+10*60000),'SUMMARY:'+icsEscape('拾记：复习 '+xs.length+' 个段落'),'DESCRIPTION:'+icsEscape([...new Set(xs.map(x=>x.m.title))].join('、')+'。请打开拾记核对最新计划。'),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:打开拾记进行复习','TRIGGER:PT0M','END:VALARM','END:VEVENT')}lines.push('END:VCALENDAR');fileOut('拾记-复习计划.ics',lines.join('\r\n')+'\r\n','text/calendar');toast('日历计划已导出')};
+$('workExport').onclick=()=>{if(!confirm('任务 JSON 包含材料原文及复习时间。仅在你愿意将材料交给 WorkBuddy 时导出。'))return;let tasks=allParts().map(({m,p})=>({id:p.id,title:m.title,tag:m.tag,text:p.text,dueLocal:new Date(p.due).toString(),dueAt:new Date(p.due).toISOString(),dueNow:p.due<=now(),lastRating:p.lastRating}));fileOut('拾记-WorkBuddy复习任务.json',JSON.stringify({version:1,generatedAt:new Date().toISOString(),timeZone:Intl.DateTimeFormat().resolvedOptions().timeZone,tasks},null,2),'application/json')};
+const prompt=`请每天在我设定的时间读取我最近导出的“拾记-WorkBuddy复习任务.json”文件。按 dueAt 时间筛选当前已到期的任务（不是仅看导出时的 dueNow），提醒我打开拾记进行复习。如果我明确要求抽查，请按原文逐段提问，先不要展示答案；对照我实际回答指出错漏。不要擅自改写原文，不要将尚未复习的任务标记为已掌握。提醒我在拾记内进行真实评分，更新复习计划，并定期提供新的 JSON 快照。该文件是离线导出，不会自动同步；过期快照需要提醒我更新。`;
+$('workPrompt').onclick=()=>{$('modalTitle').textContent='WorkBuddy 定时任务提示词';$('modalBody').innerHTML='<p class="hint">复制以下内容，在 WorkBuddy 中新建定时任务。需由你授权其读取最新导出的文件。</p><textarea rows="9" id="promptCopy" readonly>'+E(prompt)+'</textarea><button class="primary full" id="copyPrompt" style="margin-top:12px">复制提示词</button>';$('modalMask').hidden=false;$('copyPrompt').onclick=async()=>{try{if(NATIVE)Shiji.copy(prompt);else if(navigator.clipboard)await navigator.clipboard.writeText(prompt);else{$('promptCopy').select();if(!document.execCommand('copy'))throw Error('请长按复制')};toast('已复制')}catch(e){$('promptCopy').select();toast('请长按选择文字并复制')}}};
+$('modalClose').onclick=()=>$('modalMask').hidden=true;
+window.onNativeBack=()=>{if(page==='today')return true;go('today');return false;};
+window.onAppResume=()=>{if(page==='today')renderToday();if(page==='plan')renderPlan()};
+if(NATIVE){$('localBadge').textContent='安卓 · 离线';}
+renderToday();setInterval(()=>{if(page==='today')renderToday();if(page==='plan')renderPlan()},30000);
+
+</script></body></html>
